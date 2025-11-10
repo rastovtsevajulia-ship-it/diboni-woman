@@ -1,0 +1,86 @@
+[
+  {
+    "id": "jacket-01",
+    "title": "Шерстяной пиджак 'Minimal'",
+    "description": "Классический пиджак из нежной шерсти, идеально подойдёт в офис и на встречи.",
+    "price": 12990,
+    "image": "/images/jacket1.jpg",
+    "category": "пиджаки",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "бежевый",
+      "коричневый"
+    ]
+  },
+  {
+    "id": "jacket-02",
+    "title": "Пиджак прямого кроя 'Urban'",
+    "description": "Модный прямой силуэт, минималистичный дизайн.",
+    "price": 14990,
+    "image": "/images/jacket2.jpg",
+    "category": "пиджаки",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "чёрный",
+      "серый"
+    ]
+  },
+  {
+    "id": "suit-01",
+    "title": "Костюм 'Elegance' (жакет + брюки)",
+    "description": "Идеальный офисный костюм, современный крой и комфорт.",
+    "price": 25990,
+    "image": "/images/suit1.jpg",
+    "category": "костюмы",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "тёмно-синий",
+      "коричневый"
+    ]
+  },
+  {
+    "id": "coat-01",
+    "title": "Пальто 'Classic Wool'",
+    "description": "Тёплое пальто из 100% шерсти с элегантным воротником.",
+    "price": 19990,
+    "image": "/images/coat1.jpg",
+    "category": "пальто",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "colors": [
+      "camel",
+      "чёрный"
+    ]
+  },
+  {
+    "id": "coat-02",
+    "title": "Пальто 'Oversize'",
+    "description": "Свободный силуэт, современный городской стиль.",
+    "price": 21990,
+    "image": "/images/coat2.jpg",
+    "category": "пальто",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "бежевый"
+    ]
+  }
+]

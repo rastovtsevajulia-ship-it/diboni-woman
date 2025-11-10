@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40" viewBox="0 0 200 40" role="img" aria-label="DIBONI">
+  <rect width="200" height="40" fill="white"/>
+  <text x="8" y="28" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#5C3A21">DIBONI</text>
+  <rect x="140" y="12" width="22" height="8" rx="2" fill="#FFD400"/>
+</svg>

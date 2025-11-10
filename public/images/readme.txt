@@ -1,0 +1,1 @@
+Поместите сюда изображения товаров: jacket1.jpg, jacket2.jpg, suit1.jpg, coat1.jpg, coat2.jpg
